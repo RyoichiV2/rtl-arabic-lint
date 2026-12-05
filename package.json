@@ -1,0 +1,27 @@
+{
+  "name": "rtl-arabic-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency GitHub Action and CLI to lint Arabic text, Unicode presentation forms, Bidi controls, and RTL HTML/CSS issues.",
+  "main": "src/index.js",
+  "bin": {
+    "rtl-arabic-lint": "src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "node src/index.js"
+  },
+  "keywords": [
+    "arabic",
+    "rtl",
+    "linter",
+    "github-action",
+    "i18n",
+    "l10n",
+    "bidi",
+    "css-logical-properties"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

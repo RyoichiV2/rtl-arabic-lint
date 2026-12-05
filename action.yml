@@ -1,0 +1,36 @@
+name: 'Arabic & RTL Lint'
+description: 'Automatically lint HTML, CSS, JS/TS, and locale JSON files for Arabic and RTL (right-to-left) issues in your repository.'
+author: 'Ryoichi'
+branding:
+  icon: 'check-circle'
+  color: 'green'
+
+inputs:
+  path:
+    description: 'Root directory to scan'
+    required: false
+    default: '.'
+  fail-on-error:
+    description: 'Fail the workflow if any error-level issues are found'
+    required: false
+    default: 'true'
+  check-css-logical:
+    description: 'Warn on physical CSS directional properties (e.g. margin-left, text-align: left)'
+    required: false
+    default: 'true'
+  ignore:
+    description: 'Comma-separated folder or file names to ignore'
+    required: false
+    default: 'node_modules,.git,dist,build,.next,coverage'
+
+outputs:
+  errors-count:
+    description: 'Total number of error-level issues found'
+  warnings-count:
+    description: 'Total number of warning-level issues found'
+  files-scanned:
+    description: 'Total number of files scanned'
+
+runs:
+  using: 'node20'
+  main: 'src/index.js'
